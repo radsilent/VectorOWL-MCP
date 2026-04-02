@@ -1,0 +1,17 @@
+Author: Matthew Collaro
+Date: April 2026
+
+Overview
+
+VectorOWL + MCP (Model Context Protocol) is a proposed next-generation systems engineering paradigm that unifies symbolic ontologies, vector embeddings, and deterministic constraint systems into a single architecture. The system combines a graph-based knowledge model (inspired by OWL), a native vector layer for similarity and learned representations, and a deterministic “anchor” layer for enforcing constraints in safety-critical domains such as aerospace and automotive engineering. MCP acts as the runtime layer, maintaining identity, synchronization, and execution across all model artifacts, simulations, and real-world data.
+
+This concept introduces a hybrid reasoning approach that separates probabilistic insight (vectors) from deterministic truth (anchors), enabling both learning-driven design and verifiable system correctness.
+
+Purpose
+
+This repository establishes the original concept and terminology for VectorOWL + MCP as of the date above. Further technical details and implementations are not included in this initial publication.
+
+Status
+
+Concept proposal / prior art declaration
+
