@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "vectorowl-runtime": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${userHome}/path/to/VectorOWL/mcp/dist/index.js",
+        "--mode",
+        "stdio"
+      ],
+      "env": {
+        "VECTOROWL_API_BASE_URL": "http://127.0.0.1:8080",
+        "VECTOROWL_LOG_LEVEL": "info"
+      }
+    }
+  }
+}
