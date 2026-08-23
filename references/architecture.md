@@ -1,6 +1,6 @@
-# VectorOWL architecture reference
+# VectorMBE architecture reference
 
-Concise reference aligned with Vector Stream Systems’ public VectorOWL + MCP material (neuro-symbolic MBSE for aerospace, automotive, infrastructure).
+Concise reference aligned with Vector Stream Systems’ public VectorMBE + MCP material (neuro-symbolic MBSE for aerospace, automotive, infrastructure).
 
 ## Problem frame (why hybrid)
 
@@ -42,7 +42,7 @@ Use **α** deliberately: low α favors retrieval and anomaly adjacency; high α 
 
 ## neuro-symbolic MBSE alignment
 
-VectorOWL aligns with the neuro-symbolic MBSE research framework (Hanke et al., Proceedings of the Design Society, 2025), which proposes retrieval-augmented generation over knowledge graphs for AI-augmented systems engineering:
+VectorMBE aligns with the neuro-symbolic MBSE research framework (Hanke et al., Proceedings of the Design Society, 2025), which proposes retrieval-augmented generation over knowledge graphs for AI-augmented systems engineering:
 
 - **Automatic graph construction:** LLMs parse unstructured engineering documents (requirements, functions, logical elements) and map them into the OWL/RDF graph as typed nodes and edges—reducing manual modeling effort.
 - **Natural-language graph querying:** Users ask questions in plain English (e.g., "Which functions satisfy requirement R-042?") and the LLM translates intent into SPARQL or structured graph traversals, retrieving subgraphs with traceability.
@@ -51,7 +51,7 @@ VectorOWL aligns with the neuro-symbolic MBSE research framework (Hanke et al., 
 
 ## Comparative positioning (feature-level)
 
-| Dimension | Typical SysML v2 posture | Typical digital twin posture | VectorOWL + MCP |
+| Dimension | Typical SysML v2 posture | Typical digital twin posture | VectorMBE + MCP |
 |-----------|---------------------------|--------------------------------|-----------------|
 | Reasoning mode | Symbolic/logical | Physics/simulation-centric | **Hybrid neuro-symbolic** |
 | Data integration | Manual/API | Real-time streams | **Real-time manifold sync** + graph + unstructured ingestion |

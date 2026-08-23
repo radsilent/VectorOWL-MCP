@@ -2,7 +2,7 @@
 
 ## 1) Executive architecture summary
 
-**User:** “Explain VectorOWL to our chief engineer in five bullets.”
+**User:** “Explain VectorMBE to our chief engineer in five bullets.”
 
 **Response pattern:**
 
@@ -10,7 +10,7 @@
 2. Entity model: each object has OWL axioms **and** a vector embedding for similarity and retrieval.
 3. Hybrid inference balances logical proof vs. manifold similarity via **α**.
 4. **Anchors** encode hard physical/regulatory constraints that similarity cannot override.
-5. **MCP** connects CAD/CAE/telemetry tools through Context Servers and a global URI registry; **vectorowld** (roadmap) provides the Rust/HTTP runtime spine.
+5. **MCP** connects CAD/CAE/telemetry tools through Context Servers and a global URI registry; **vectormbed** (roadmap) provides the Rust/HTTP runtime spine.
 
 ## 2) Integration risk review
 

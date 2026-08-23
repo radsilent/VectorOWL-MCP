@@ -1,16 +1,16 @@
 {
   "mcpServers": {
-    "vectorowl-runtime": {
+    "vectormbe-runtime": {
       "type": "stdio",
       "command": "node",
       "args": [
-        "${userHome}/path/to/VectorOWL/mcp/dist/index.js",
+        "${userHome}/path/to/VectorMBE/mcp/dist/index.js",
         "--mode",
         "stdio"
       ],
       "env": {
-        "VECTOROWL_API_BASE_URL": "http://127.0.0.1:8080",
-        "VECTOROWL_LOG_LEVEL": "info"
+        "VECTORMBE_API_BASE_URL": "http://127.0.0.1:8080",
+        "VECTORMBE_LOG_LEVEL": "info"
       }
     }
   }

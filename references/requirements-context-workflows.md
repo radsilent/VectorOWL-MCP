@@ -1,8 +1,8 @@
 # Requirements and models as shared context
 
-Version-controlled engineering programs often maintain **normative statements** (requirements, constraints), **architecture and behavior models**, and **verification evidence** in parallel. VectorOWL is meant to sit across those artifacts so identity, trace links, and tool-fed updates stay coherent.
+Version-controlled engineering programs often maintain **normative statements** (requirements, constraints), **architecture and behavior models**, and **verification evidence** in parallel. VectorMBE is meant to sit across those artifacts so identity, trace links, and tool-fed updates stay coherent.
 
-| Concern | Typical program need | VectorOWL emphasis |
+| Concern | Typical program need | VectorMBE emphasis |
 |---------|----------------------|-------------------|
 | Source of truth | Traceable specs and decisions | Ontology + embeddings + **Anchors** + MCP **runtime** sync |
 | AI / assistant use | Stable context for tools, not stale PDFs | **Native vectors** + hybrid inference + tool **Context Servers** |
@@ -11,7 +11,7 @@ Version-controlled engineering programs often maintain **normative statements** 
 When a workspace keeps requirements or specs in Markdown, YAML, PLM, or another system:
 
 1. Keep **normative statements** and **verification records** where your program owns them.
-2. Map enduring elements to **VectorOWL URIs** for graph identity; use MCP to attach **verification evidence** and **simulation summaries** as attributes or linked individuals.
+2. Map enduring elements to **VectorMBE URIs** for graph identity; use MCP to attach **verification evidence** and **simulation summaries** as attributes or linked individuals.
 3. Treat **Anchors** as the **hard** representation of standards or safety limits that **must** trace to certification-relevant claims—not as informal notes.
 
 Do **not** assume a particular vendor CLI or schema unless the workspace provides it; adapt naming and paths to the customer’s toolchain.
@@ -24,7 +24,7 @@ Do **not** assume a particular vendor CLI or schema unless the workspace provide
 
 | Layer | What it is | Role |
 |-------|------------|------|
-| **MCP: `vectorowl-mcp`** | stdio server → `vectorowld` | Identity, hybrid inference, Anchors, SPARQL-shaped tools, ContextUpdate awareness |
+| **MCP: `vectormbe-mcp`** | stdio server → `vectormbed` | Identity, hybrid inference, Anchors, SPARQL-shaped tools, ContextUpdate awareness |
 | **MCP: requirements bridge** *(your implementation)* | e.g. thin wrapper over **Reqvire** CLI or your Markdown schema | `validate`, `collect`, `coverage`, `change-impact`, `model` — **executable** quality gates |
 | **MCP: Obsidian bridge** *(your implementation)* | Vault I/O + chart generation | Publish **plots, Mermaid, dashboards** next to specs |
 | **`SKILL.md` (optional)** | Static text | Vocabulary alignment only — **not** a replacement for the rows above |
@@ -62,7 +62,7 @@ vault/
 - Change impact: subgraph affected by a commit or baseline delta.
 - Anchor status: pass/warn/critical counts over time (simple line or bar from exported metrics).
 
-**Rule:** deterministic numbers come from **Reqvire / vectorowld / anchors**; Obsidian **displays** them. Avoid hand-editing `_generated/` except during bring-up.
+**Rule:** deterministic numbers come from **Reqvire / vectormbed / anchors**; Obsidian **displays** them. Avoid hand-editing `_generated/` except during bring-up.
 
 ---
 
@@ -70,7 +70,7 @@ vault/
 
 1. Engineers edit normative Markdown (or PLM export) under version control.
 2. **Requirements MCP** runs validation and coverage on demand or in CI; emits structured results.
-3. **`vectorowl-mcp`** keeps ontology IDs, embeddings, and consistency checks aligned with the same elements where you map them.
+3. **`vectormbe-mcp`** keeps ontology IDs, embeddings, and consistency checks aligned with the same elements where you map them.
 4. **Obsidian MCP** refreshes dashboards and diagrams so stakeholders see **plots and trace views** without opening a terminal.
 5. Optional **`SKILL.md`** only ensures assistants use the same vocabulary when explaining the above — it does **not** execute steps 2–4.
 
